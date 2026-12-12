@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.stephendavis.jellydrift",
+        "sha256_cert_fingerprints": ["2C:56:27:D2:83:4B:22:6E:CE:8B:38:17:52:4A:D1:4F:45:CA:48:E4:F0:3C:75:42:74:78:68:DA:70:0E:65:47"]
+      }
+    }]
