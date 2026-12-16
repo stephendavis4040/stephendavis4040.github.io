@@ -3,6 +3,9 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.stephendavis.jellydrift",
-        "sha256_cert_fingerprints": ["2C:56:27:D2:83:4B:22:6E:CE:8B:38:17:52:4A:D1:4F:45:CA:48:E4:F0:3C:75:42:74:78:68:DA:70:0E:65:47"]
+        "sha256_cert_fingerprints": [
+          "C5:D2:68:4F:CE:A4:E2:ED:F7:E5:94:24:56:E7:D5:A0:15:E2:E5:43:55:95:4A:BE:A7:0C:FB:DB:97:01:89:28",
+          "2C:56:27:D2:83:4B:22:6E:CE:8B:38:17:52:4A:D1:4F:45:CA:48:E4:F0:3C:75:42:74:78:68:DA:70:0E:65:47"
+        ]
       }
     }]
